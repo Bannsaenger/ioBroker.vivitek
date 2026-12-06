@@ -1,0 +1,18 @@
+{
+    "errSelectDevice": "Nenhum tipo de dispositivo escolhido",
+    "hlpAnswerTimeout": "Tempo máximo para esperar por uma resposta (em MS)",
+    "hlpHost": "Address ip ou fqdn do dispositivo",
+    "hlpIinactivityTimeout": "Tempo máximo para aguardar uma resposta correta. Caso contrário, a conexão será cortada e reconectada (em MS)",
+    "hlpPollDelay": "Tempo entre as consultas de status cíclico (em MS)",
+    "hlpPort": "TCP-Port (Padrão: 23)",
+    "hlpReconnectDelay": "Hora de esperar após uma falha de conexão para reconectar (em MS)",
+    "hlpSelectDevice": "Somente se o tipo de dispositivo for escolhido, uma comunicação puder ser estabelecida",
+    "lblAnswerTimeout": "Resposta Timeout",
+    "lblHost": "Hospedar",
+    "lblIinactivityTimeout": "Tempo limite de inatividade",
+    "lblPollDelay": "Atraso da pesquisa",
+    "lblPort": "TCP-port",
+    "lblReconnectDelay": "Reconecte o atraso",
+    "lblSelectDevice": "Selecione dispositivo/projetor",
+    "options": "opções"
+}

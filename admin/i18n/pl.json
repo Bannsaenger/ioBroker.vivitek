@@ -1,0 +1,18 @@
+{
+    "errSelectDevice": "Brak typu urządzenia",
+    "hlpAnswerTimeout": "maksymalny czas na czekanie na odpowiedź (w MS)",
+    "hlpHost": "Address IP lub FQDN z urządzenia",
+    "hlpIinactivityTimeout": "Maksymalny czas na czekanie na poprawną odpowiedź. W przeciwnym razie połączenie zostanie wycięte i ponownie połączone (w MS)",
+    "hlpPollDelay": "Czas między zapytania o status cykliczne (w MS)",
+    "hlpPort": "TCP-Port (domyślnie: 23)",
+    "hlpReconnectDelay": "Czas poczekać po awarii połączenia do ponownego połączenia (w MS)",
+    "hlpSelectDevice": "Tylko jeśli wybrano typ urządzenia, można ustalić komunikację",
+    "lblAnswerTimeout": "Odpowiedz na limit czasu",
+    "lblHost": "Gospodarz",
+    "lblIinactivityTimeout": "Limit czasu bezczynności",
+    "lblPollDelay": "Opóźnienie ankiety",
+    "lblPort": "TCP-Port",
+    "lblReconnectDelay": "Ponowne połączenie opóźnienia",
+    "lblSelectDevice": "Wybierz urządzenie/projektor",
+    "options": "opcje"
+}

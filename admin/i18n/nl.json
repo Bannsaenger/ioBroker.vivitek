@@ -1,0 +1,18 @@
+{
+    "errSelectDevice": "Geen apparaattype gekozen",
+    "hlpAnswerTimeout": "Maximale tijd om te wachten op een antwoord (in MS)",
+    "hlpHost": "Ip-adres of fqdn van het apparaat",
+    "hlpIinactivityTimeout": "Maximale tijd om te wachten op een correct antwoord. Anders wordt de verbinding gesneden en opnieuw verbonden (in MS)",
+    "hlpPollDelay": "Tijd tussen cyclische statusquerys (in MS)",
+    "hlpPort": "TCP-Port (standaard: 23)",
+    "hlpReconnectDelay": "Tijd om te wachten na een verbindingsfout om opnieuw verbinding te maken (in MS)",
+    "hlpSelectDevice": "Alleen als het apparaattype wordt gekozen, kan een communicatie worden vastgesteld",
+    "lblAnswerTimeout": "Antwoord time -out",
+    "lblHost": "Gastheer",
+    "lblIinactivityTimeout": "Time -out inactiviteit",
+    "lblPollDelay": "Poll -vertraging",
+    "lblPort": "TCP-poort",
+    "lblReconnectDelay": "Verbind de vertraging opnieuw",
+    "lblSelectDevice": "Selecteer Device/Projector",
+    "options": "opties"
+}

@@ -1,0 +1,18 @@
+{
+    "errSelectDevice": "没有设备类型选择",
+    "hlpAnswerTimeout": "等待答案的最大时间（在MS中）",
+    "hlpHost": "设备的IP地址或FQDN",
+    "hlpIinactivityTimeout": "最大的时间等待正确的答案。否则将切割连接并重新连接（在MS中）",
+    "hlpPollDelay": "环状状态查询之间的时间（在MS中）",
+    "hlpPort": "TCP-PORT（默认值：23）",
+    "hlpReconnectDelay": "是时候等待重新连接的连接失败（在MS中）",
+    "hlpSelectDevice": "只有选择设备类型可以建立通信",
+    "lblAnswerTimeout": "回答超时",
+    "lblHost": "主持人",
+    "lblIinactivityTimeout": "无活动超时",
+    "lblPollDelay": "民意调查延迟",
+    "lblPort": "TCP港",
+    "lblReconnectDelay": "重新连接延迟",
+    "lblSelectDevice": "选择设备/投影仪",
+    "options": "选项"
+}

@@ -157,7 +157,7 @@ class Vivitek extends utils.Adapter {
      */
     clientReconnect() {
         this.log.info(`Vivitek try to reconnect in: ${this.config.reconnectDelay}ms`);
-        this.projector.timerReconnect = setTimeout(this.clientConnect.bind(this), this.config.reconnectDelay);
+        this.projector.timerReconnect = this.setTimeout(this.clientConnect.bind(this), this.config.reconnectDelay);
     }
 
     /**
@@ -191,7 +191,7 @@ class Vivitek extends utils.Adapter {
             const localBuffer = this.sendBuffer.shift();
             this.log.debug(`Vivitek send data: "${localBuffer.command}"`);
             this.projector.waitForAnswer = true;
-            this.projector.timerWaitForAnswer = setTimeout(
+            this.projector.timerWaitForAnswer = this.setTimeout(
                 this.onClientWaitForAnswerExceeded.bind(this),
                 this.config.answerTimeout,
             );
@@ -224,7 +224,10 @@ class Vivitek extends utils.Adapter {
     clientDoPolling() {
         this.log.silly('Vivitek send polling, query status');
         if (!this.projector.intervallQueryPower) {
-            this.projector.intervallQueryPower = setInterval(this.clientDoPolling.bind(this), this.config.pollDelay);
+            this.projector.intervallQueryPower = this.setInterval(
+                this.clientDoPolling.bind(this),
+                this.config.pollDelay,
+            );
         }
         this.clientSendData({ command: 'op status ?' });
     }
@@ -501,7 +504,7 @@ class Vivitek extends utils.Adapter {
                 if (this.projector.timerInactivityTimeout) {
                     this.projector.timerInactivityTimeout.refresh();
                 } else {
-                    this.projector.timerInactivityTimeout = setTimeout(
+                    this.projector.timerInactivityTimeout = this.setTimeout(
                         this.onClientInactivityTimeoutExceeded.bind(this),
                         this.config.inactivityTimeout,
                     );

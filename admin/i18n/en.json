@@ -1,0 +1,18 @@
+{
+    "errSelectDevice": "no device type chosen",
+    "hlpAnswerTimeout": "maximum time to wait for a answer (in ms)",
+    "hlpHost": "IP-Address or FQDN from the device",
+    "hlpIinactivityTimeout": "maximum time to wait for a correct answer. Otherwise the connection will be cut and reconnected (in ms)",
+    "hlpPollDelay": "time between cyclic status querys (in ms)",
+    "hlpPort": "TCP-Port (default: 23)",
+    "hlpReconnectDelay": "time to wait after a connection failure for reconnect (in ms)",
+    "hlpSelectDevice": "Only if device type is chosen a communication can be established",
+    "lblAnswerTimeout": "Answer timeout",
+    "lblHost": "Host",
+    "lblIinactivityTimeout": "Inactivity Timeout",
+    "lblPollDelay": "Poll Delay",
+    "lblPort": "TCP-Port",
+    "lblReconnectDelay": "Reconnect Delay",
+    "lblSelectDevice": "select device/projector",
+    "options": "options"
+}

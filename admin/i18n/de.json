@@ -1,0 +1,18 @@
+{
+    "errSelectDevice": "kein Gerätetyp gewählt",
+    "hlpAnswerTimeout": "Maximale Zeit, um auf eine Antwort zu warten (in ms)",
+    "hlpHost": "IP-Addesse oder FQDN vom Gerät",
+    "hlpIinactivityTimeout": "Maximale Zeit, um auf eine korrekte Antwort zu warten. Andernfalls wird die Verbindung geschnitten und wieder verbunden (in ms)",
+    "hlpPollDelay": "Zeit zwischen zyklischen Statusanfragen (in ms)",
+    "hlpPort": "TCP-Port (Standard: 23)",
+    "hlpReconnectDelay": "Zeit zum Warten nach einem Verbindungsfehler zur Wiederverbindung (in ms)",
+    "hlpSelectDevice": "Nur wenn der Gerätetyp ausgewählt wird, kann die Kommunikation gestartet werden",
+    "lblAnswerTimeout": "Antworte Timeout",
+    "lblHost": "Host",
+    "lblIinactivityTimeout": "Inaktivitätszeitüberschreitung",
+    "lblPollDelay": "Wahlverzögerung",
+    "lblPort": "TCP-Port",
+    "lblReconnectDelay": "Verbinden Sie die Verzögerung wieder",
+    "lblSelectDevice": "Wählen Sie Geräte/Projektor",
+    "options": "Optionen"
+}
