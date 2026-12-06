@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "vivitek",
-    "version": "0.1.3",
+    "version": "0.1.4",
     "news": {
+      "0.1.4": {
+        "en": "Adapter requires node.js >= 22 now\nupdated dependencies and issues from repository checker",
+        "de": "Adapter benötigt jetzt node.js >= 22\nRepository-Checker hat Abhängigkeiten und Probleme aktualisiert",
+        "ru": "Теперь для адаптера требуется файл node.js >= 22\nобновленные зависимости и проблемы с помощью средства проверки репозитория",
+        "pt": "O adaptador exige node.js >= 2\ndependências e problemas atualizados do Repository Checker",
+        "nl": "Voor de adapter is nu node.js >= 22 nodig\nbijgewerkte afhankelijkheden en problemen van de repository checker",
+        "fr": "Adapter nécessite node.js >= 22\ndépendances et problèmes mis à jour avec Repository Checker",
+        "it": "Adapter richiede node.js =2 ora\ndipendenze e problemi aggiornati da Repository Checker",
+        "es": "El adaptador necesita node.js >= 22 ahora\nactualizó las dependencias y temas de Repository Checker",
+        "pl": "Adapter wymaga teraz node.js >= 22\nzaktualizowane zależności i problemy z kontrolera repozytorium",
+        "uk": "Адаптер вимагає node.js >= 22 зараз\nоновлені залежності та проблеми з перевірки сховища",
+        "zh-cn": "适配器现在需要 node.js >= 22\n更新了仓库检查器中的依赖关系和问题"
+      },
       "0.1.3": {
         "en": "updated dependencies and issues from repository checker\nmigrate to NPM Trusted Publishing",
         "de": "aktualisierte abhängigkeiten und probleme von repository checker\nmigrate to NPM Trusted Publishing",
